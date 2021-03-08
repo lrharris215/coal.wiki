@@ -3,4 +3,4 @@ Welcome to the Coal wiki!
 
 ## Design Documents
 - [MVP List](https://github.com/lrharris215/coal/wiki/MVP-List)
-- Schema
+- [Schema](https://github.com/lrharris215/coal/wiki/Schema)
