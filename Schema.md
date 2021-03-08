@@ -32,34 +32,34 @@
 
 ## Purchases Table
 
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| buyer_id    | integer   | not null, foreign key |
-| game_id     | integer   | not null, foreign key |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| buyer_id    | integer   | not null, indexed, foreign key |
+| game_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 - joins table between users and games
 
 ## Reviews Table
 
-| Column Name | Data Type | Details               |
-|-------------|-----------|-----------------------|
-| id          | integer   | not null              |
-| author_id   | integer   | not null, foreign key |
-| game_id     | integer   | not null, foreign key |
-| title       | string    | not null              |
-| body        | string    | not null              |
-| created_at  | datetime  | not null              |
-| updated_at  | datetime  | not null              |
+| Column Name | Data Type | Details                        |
+|-------------|-----------|--------------------------------|
+| id          | integer   | not null                       |
+| author_id   | integer   | not null, indexed, foreign key |
+| game_id     | integer   | not null, indexed, foreign key |
+| title       | string    | not null                       |
+| body        | string    | not null                       |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
 
 ## Reactions Table
 
-| Column Name   | Data Type | Details               |
-|---------------|-----------|-----------------------|
-| id            | integer   | not null              |
-| reacter_id    | integer   | not null, foreign key |
-| review_id     | integer   | not null, foreign key |
-| reaction_type | string    | not null              |
-| created_at    | datetime  | not null              |
-| updated_at    | datetime  | not null              |
+| Column Name   | Data Type | Details                        |
+|---------------|-----------|--------------------------------|
+| id            | integer   | not null                       |
+| reacter_id    | integer   | not null, indexed, foreign key |
+| review_id     | integer   | not null, indexed, foreign key |
+| reaction_type | string    | not null                       |
+| created_at    | datetime  | not null                       |
+| updated_at    | datetime  | not null                       |
