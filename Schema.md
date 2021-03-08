@@ -52,3 +52,14 @@
 | body        | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+## Reactions Table
+
+| Column Name   | Data Type | Details               |
+|---------------|-----------|-----------------------|
+| id            | integer   | not null              |
+| reacter_id    | integer   | not null, foreign key |
+| review_id     | integer   | not null, foreign key |
+| reaction_type | string    | not null              |
+| created_at    | datetime  | not null              |
+| updated_at    | datetime  | not null              |
