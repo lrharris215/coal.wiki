@@ -2,5 +2,5 @@ Welcome to the Coal wiki!
 
 
 ## Design Documents
-- MVP List
+- [MVP List](https://github.com/lrharris215/coal/wiki/MVP-List)
 - Schema
