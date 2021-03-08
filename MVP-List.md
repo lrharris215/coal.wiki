@@ -19,9 +19,10 @@
     - Logged-in users will have access to their Coal Library.
     - The library is a collection of all the games the user has ever purchased from Coal. 
 
-6) Reviews and Comments
+6) Reviews and Reactions
     - Logged in users can leave reviews on games product pages. 
-    - Users can also leave comments on the reviews left by other users. 
+    - Users can leave reactions to those reviews, and mark them as helpful/unhelpful/funny/etc. 
+    
 
 7) Production README1. 
 
