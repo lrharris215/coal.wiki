@@ -30,6 +30,19 @@
 
 -index on title
 
+##Game-Images Table
+
+| Column Name | Data Type | Details                         |
+|-------------|-----------|---------------------------------|
+| id          | integer   | not null                        |
+| game_id     | integer   |  not null, indexed, foreign key |
+| img_url     | string    | not null                        |
+| img_type    | string    | not null                        |
+| created_at  | datetime  | not null                        |
+| updated_at  | datetime  | not null                        |
+
+- index on game_id, foreign key
+
 ## Purchases Table
 
 | Column Name | Data Type | Details                        |
@@ -40,6 +53,8 @@
 | updated_at  | datetime  | not null                       |
 
 - joins table between users and games
+- indexes on buyer_id and game_id, presence: true
+- index on [buyer_id, game_id], unique: true
 
 ## Reviews Table
 
@@ -53,6 +68,9 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
+indexes on author_id and game_id, presence: true
+index on [author_id, game_id], unique: true
+
 ## Reactions Table
 
 | Column Name   | Data Type | Details                        |
@@ -63,3 +81,6 @@
 | reaction_type | string    | not null                       |
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
+
+indexes on reacter_id and review_id, presence: true
+index on [reacter_id, review_id, reaction_type] unique: true
