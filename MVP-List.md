@@ -5,11 +5,11 @@
 2) User Auth
     - Users can sign up, log in, and log out of their accounts.
     - There is a guest account for demo purposes. 
-    - There are some features that will not be available to users that aren't logged in.
+    - Logged out users can still browse the games in the store, but only logged in users can make purchases, access their library, or leave reviews or reactions. 
 
 3) Games Listings
     - Users can browse the games for sale.
-    - Each game will have a title, a description, a price, and at least 1 picture. 
+    - Each game will have a title, a description, a price, developer and publisher details, and at least 1 picture. 
 
 4) Shopping Cart
     - A user's shopping cart will hold games for the user until they are ready to purchase them. 
@@ -24,7 +24,7 @@
     - Users can leave reactions to those reviews, and mark them as helpful/unhelpful/funny/etc. 
     
 
-7) Production README1. 
+7) Production README
 
 
 
