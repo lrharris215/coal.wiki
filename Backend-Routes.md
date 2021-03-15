@@ -3,8 +3,7 @@
 
 # API Endpoints
 ## Users
-- GET api/users/:userID
-    - The users show page. Shows their username and a list of games in their library, as well as any reviews they have left. (This is a little different from real Steam. Maybe unnecessary for the scope of the project?)
+
 - POST api/users
     - For creating a new user account. 
 
@@ -32,8 +31,9 @@
 - POST api/games/:gameId/reviews
     - Creates a new review tied to a specific game. 
 
+# Bonus
 ## Reactions
-- POST api/reactions
+- POST api/reviews/:reviewId/reactions
     - Creates a new reaction on a review.
-- DELETE api/reactions/:reactionId
+- DELETE api/reviews/:reviewId/reactions/:reactionId
     - Undoes a reaction. 
