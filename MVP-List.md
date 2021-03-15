@@ -12,16 +12,16 @@
     - Each game will have a title, a description, a price, developer and publisher details, and at least 1 picture. 
 
 4) **Shopping Cart** (3/19/21)*
-    - A user's shopping cart will hold games for the user until they are ready to purchase them. 
+    - A user's shopping cart will hold games for the user until they are ready to purchase them.
     - Users can purchase their games directly from the shopping cart. 
 
 5) **Library** (3/23/21)*
     - Logged-in users will have access to their Coal Library.
     - The library is a collection of all the games the user has ever purchased from Coal. 
 
-6) Reviews (3/25/21)*
-    - Logged in users can leave reviews on games product pages. 
-    - Users can view reviews of a game on that games' product page.
+6) **Reviews** (3/25/21)* 
+    - Logged in users can leave reviews on games product pages.
+    - Users can view reviews of a game on that games' product page.
     
 7) Production README (3/26/21)*
 
