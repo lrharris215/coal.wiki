@@ -24,13 +24,14 @@
 | description     | text      |                   |
 | developer       | string    | not null          |
 | publisher       | string    | not null          |
-| price(in cents) | integer   | not null          |
+| price           | integer   | not null          |
 | created_at      | datetime  | not null          |
 | updated_at      | datetime  | not null          |
 
--index on title
+- index on title
+- price in cents
 
-##Game-Images Table
+## Game-Images Table
 
 | Column Name | Data Type | Details                         |
 |-------------|-----------|---------------------------------|
@@ -41,7 +42,8 @@
 | created_at  | datetime  | not null                        |
 | updated_at  | datetime  | not null                        |
 
-- index on game_id, foreign key
+- index on game_id, foreign key (connects to games table)
+- img_type can be either "thumbnail" or "screenshot"
 
 ## Purchases Table
 
@@ -55,6 +57,8 @@
 - joins table between users and games
 - indexes on buyer_id and game_id, presence: true
 - index on [buyer_id, game_id], unique: true
+- buyer_id is a foreign key, connects to the users table
+- game_id is a foreign key, connects to the games table
 
 ## Reviews Table
 
@@ -68,9 +72,13 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-indexes on author_id and game_id, presence: true
-index on [author_id, game_id], unique: true
+- indexes on author_id and game_id, presence: true
+- index on [author_id, game_id], unique: true
+- author_id is a foreign key, connects to the users table
+- game_id is a foreign key, connects to the games table
 
+
+# Bonus Schema
 ## Reactions Table
 
 | Column Name   | Data Type | Details                        |
@@ -82,5 +90,7 @@ index on [author_id, game_id], unique: true
 | created_at    | datetime  | not null                       |
 | updated_at    | datetime  | not null                       |
 
-indexes on reacter_id and review_id, presence: true
-index on [reacter_id, review_id, reaction_type] unique: true
+- indexes on reacter_id and review_id, presence: true
+- index on [reacter_id, review_id, reaction_type] unique: true
+- reacter_id is a foreign key, connects to the users table
+- review_id is a foreign key, connects to the reviews table
