@@ -21,6 +21,7 @@
 
 6) Reviews (3/25/21)*
     - Logged in users can leave reviews on games product pages. 
+    - Users can view reviews of a game on that games' product page.
     
 7) Production README (3/26/21)*
 
