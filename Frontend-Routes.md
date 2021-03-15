@@ -3,10 +3,10 @@
 - `/` <br/>
   - Header/Nav bar<br/>
 - `/` exact <br/>
-  - GamesIndex <br/>
-  - GamesIndexItem <br/>
-  - FeaturedGamesIndex <br/>
-  - FeaturedGamesIndexItem <br/>
+  - GamesIndex (Main index wrapper)<br/>
+  - GamesIndexItem (main) <br/> 
+  - GamesIndex (Featured index wrapper)<br/>
+  - GamesIndexItem (feature)<br/>
 
 - `/login`<br/>
   - SessionForm<br/>
@@ -27,12 +27,9 @@
 
 - `/profiles/:userId` <br/>
   - UserInformation <br/>
-  - GamesIndex <br/>
-  - GamesIndexItem <br/>
-  - ReviewsIndex <br/>
-  - ReviewsIndexItem <br/>
-  - ReactionItem(???)
-
+  - GamesIndex (Library wrapper)<br/>
+  - GamesIndexItem (library)<br/> 
+  
 
 
 
