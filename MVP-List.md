@@ -23,7 +23,7 @@
     - Logged in users can leave reviews on games product pages.
     - Users can view reviews of a game on that games' product page.
     
-7) Production README (3/26/21)*
+7) **Production README** (3/26/21)*
 
 *All dates are estimates, deadlines are subject to change. 
 
