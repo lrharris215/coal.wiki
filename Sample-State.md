@@ -41,7 +41,7 @@
     }<br/>
     ui: {<br/>
         shoppingCart: [game_id: 34]<br/>
-        // I thought this would hold a simple array of the games added. I am not sure 100% how I want to implement this yet. Save it in local storage maybe?
+        // will be stored in local storage.
     }<br/>
     errors: {<br/>
         log-in: ["Invalid username or password. Please try again"],<br/>
