@@ -19,7 +19,7 @@
   - ReviewsIndex <br/>
   - ReviewsIndexItem <br/>
   - NewReviewForm <br/>
-  - ReactionItem(???) <br/>
+  - ReactionItem(bonus) <br/>
 
 - `/cart`<br/>
   - ShoppingCartIndex <br/>
