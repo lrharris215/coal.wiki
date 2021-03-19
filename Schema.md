@@ -46,7 +46,7 @@
 | updated_at  | datetime  | not null                        |
 
 - index on game_id, foreign key (connects to games table)
-- img_type can be either "thumbnail" or "screenshot"
+- img_type can be either "title-card" or "screenshot"
 
 ## Purchases Table
 
