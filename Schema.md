@@ -17,19 +17,21 @@
 
 ## Games Table
 
-| Column Name     | Data Type | Details           |
-|-----------------|-----------|-------------------|
-| id              | integer   | not null          |
-| title           | string    | not null, indexed |
-| description     | text      |                   |
-| developer       | string    | not null          |
-| publisher       | string    | not null          |
-| price           | integer   | not null          |
-| release_date    | string    | not null          |
-| created_at      | datetime  | not null          |
-| updated_at      | datetime  | not null          |
+| Column Name     | Data Type | Details                           |
+|-----------------|-----------|-----------------------------------|
+| id              | integer   | not null                          |
+| title           | string    | not null, indexed                 |
+| description     | text      |                                   |
+| developer       | string    | not null                          |
+| publisher       | string    | not null                          |
+| price           | integer   | not null                          |
+| release_date    | date      | not null                          |
+| featured        | boolean   | not null, indexed, default false  |
+| created_at      | datetime  | not null                          |
+| updated_at      | datetime  | not null                          |
 
 - index on title
+- index on featured, default false
 - price in cents
 
 ## Game-Images Table
@@ -37,7 +39,7 @@
 | Column Name | Data Type | Details                         |
 |-------------|-----------|---------------------------------|
 | id          | integer   | not null                        |
-| game_id     | integer   |  not null, indexed, foreign key |
+| game_id     | integer   | not null, indexed, foreign key  |
 | img_url     | string    | not null                        |
 | img_type    | string    | not null                        |
 | created_at  | datetime  | not null                        |
