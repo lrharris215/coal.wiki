@@ -6,6 +6,8 @@
 
 - POST api/users
     - For creating a new user account. 
+- GET api/users/userID
+    - User show page(library)
 
 ## Session
 - POST api/session
@@ -20,9 +22,7 @@
     - Show page of an individual game.
 
 ## Purchases
-- GET api/user/:userId/purchases
-    - Retrieves the list of games a user has purchased. (Library?)
-- POST api/user/:userId/purchases
+- POST api/purchases
     - Adds a new purchase. 
 
 ## Reviews
