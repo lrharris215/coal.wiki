@@ -70,7 +70,7 @@
 | id          | integer   | not null                       |
 | author_id   | integer   | not null, indexed, foreign key |
 | game_id     | integer   | not null, indexed, foreign key |
-| title       | string    | not null                       |
+| recommended | boolean   | not null                       |
 | body        | string    | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -79,6 +79,7 @@
 - index on [author_id, game_id], unique: true
 - author_id is a foreign key, connects to the users table
 - game_id is a foreign key, connects to the games table
+- recommended defaults to false
 
 
 # Bonus Schema
